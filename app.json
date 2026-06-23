@@ -1,15 +1,21 @@
 {
   "expo": {
-    "name": "mapin",
-    "slug": "mapin",
-    "version": "1.0.0",
+    "name": "Mapin",
+    "slug": "doodlemap-chroncles-mobile-webview",
+    "owner": "pedrohhcunha",
+    "version": "1.0.1",
     "orientation": "portrait",
     "icon": "./assets/mapin-logo.png",
-    "scheme": "mapin",
+    "scheme": ["mapin", "doodlemapchronclesmobilewebview"],
     "userInterfaceStyle": "automatic",
     "ios": {
+      "supportsTablet": true,
       "icon": "./assets/mapin-logo.png",
-      "bundleIdentifier": "com.pedrohhcunha.mapin"
+      "bundleIdentifier": "com.lemesvini.doodlemap-chroncles-mobile-webview",
+      "appleTeamId": "4Z53R3J959",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "icon": "./assets/mapin-logo.png",
@@ -48,13 +54,20 @@
       [
         "expo-image-picker",
         {
-          "photosPermission": "O Mapin acessa suas fotos para você anexar uma imagem ao seu pin."
+          "photosPermission": "O Mapin acessa suas fotos para você anexar uma imagem ao seu pin.",
+          "microphonePermission": false
         }
       ]
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "111f1828-f0c8-41fe-8f3b-5530b2bbf931"
+      }
     }
   }
 }
